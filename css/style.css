@@ -1,0 +1,356 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #F5EBDD;
+    color: #3B1E1E;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #4B1725;
+    color: #E8C77B;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo h1 {
+    font-size: 30px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: #E8C77B;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+
+/* Imagem principal */
+.inicio {
+    min-height: 520px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+
+    background:
+        linear-gradient(
+            rgba(35, 12, 18, 0.70),
+            rgba(35, 12, 18, 0.70)
+        ),
+        url("../images/cafeteria.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.conteudo-inicio {
+    max-width: 750px;
+    color: #FFFFFF;
+}
+
+.subtitulo {
+    color: #E8C77B;
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+.inicio h2 {
+    color: #E8C77B;
+    font-size: 45px;
+    margin: 25px 0;
+}
+
+.inicio p {
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #A87535;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #6B2935;
+}
+
+
+/* Seções */
+section:not(.inicio) {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+section h2 {
+    color: #6B2935;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #4B1725;
+    color: #E8C77B;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Responsividade */
+@media (max-width: 650px) {
+    header {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .inicio h2 {
+        font-size: 29px;
+    }
+}
+
+/* SEÇÃO SOBRE NÓS */
+
+.sobre {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 90px 8%;
+    background-color: #EFE1CF;
+}
+
+.sobre-imagem {
+    flex: 1;
+}
+
+.sobre-imagem img {
+    width: 100%;
+    max-width: 520px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 12px 12px 0 #A87535;
+}
+
+.sobre-conteudo {
+    flex: 1;
+    max-width: 550px;
+}
+
+.sobre-conteudo h2 {
+    color: #6B2935;
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+.sobre-conteudo p {
+    color: #725C50;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.sobre-conteudo blockquote {
+    color: #A87535;
+    font-size: 20px;
+    font-style: italic;
+    margin: 25px 0;
+    padding-left: 18px;
+    border-left: 3px solid #A87535;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 750px) {
+    .sobre {
+        flex-direction: column;
+        gap: 35px;
+        padding: 60px 7%;
+    }
+
+    .sobre-imagem img {
+        height: 300px;
+    }
+
+    .sobre-conteudo h2 {
+        font-size: 29px;
+    }
+}
+
+/* CARDS DO CARDÁPIO */
+
+.container-produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.produto {
+    background-color: #FFFDF8;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(59, 30, 30, 0.12);
+    transition: transform 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-8px);
+}
+
+.produto img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.produto-info {
+    padding: 25px;
+}
+
+/* NOME DAS BEBIDAS E SOBREMESAS */
+.produto-info h3 {
+    color: #6B2935;
+    font-size: 25px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* DESCRIÇÃO */
+.produto-info p {
+    color: #725C50;
+    font-size: 17px;
+    line-height: 1.7;
+    min-height: 55px;
+}
+
+/* PREÇOS */
+.preco {
+    display: block;
+    color: #A87535;
+    font-size: 27px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* RESPONSIVIDADE DO CARDÁPIO */
+@media (max-width: 850px) {
+    .container-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .container-produtos {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* RODAPÉ PROFISSIONAL */
+
+.rodape {
+    background-color: #35121C;
+    color: #F5EBDD;
+    padding: 60px 8% 20px;
+}
+
+.rodape-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 45px;
+    max-width: 1200px;
+    margin: auto;
+    text-align: left;
+}
+
+.rodape-coluna h2 {
+    color: #E8C77B;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.rodape-coluna h3 {
+    color: #E8C77B;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.rodape-coluna p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #E8DCCB;
+}
+
+.rodape-final {
+    border-top: 1px solid #80604B;
+    margin-top: 45px;
+    padding-top: 20px;
+    text-align: center;
+    color: #D8C5A6;
+    font-size: 14px;
+    line-height: 2;
+}
+
+@media (max-width: 750px) {
+    .rodape-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+    }
+}
+.titulo-cardapio .subtitulo {
+    font-size: 18px;
+    letter-spacing: 3px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+.titulo-cardapio p {
+    font-size: 22px;
+    line-height: 1.6;
+    margin-top: 15px;
+    color: #6B4940;
+}
+.sobre-conteudo .subtitulo {
+    font-size: 18px;
+    letter-spacing: 3px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+html {
+    scroll-behavior: smooth;
+}

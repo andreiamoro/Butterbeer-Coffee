@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Butterbeer Café - Onde a magia encontra o sabor.">
+
+    <title>Butterbeer Café</title>
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        #eventos {
+            padding: 90px 8%;
+            background: #f8f0df;
+            text-align: center;
+        }
+
+        .titulo-eventos {
+            margin-bottom: 45px;
+        }
+
+        .titulo-eventos h2 {
+            font-size: 2.5rem;
+            color: #542b20;
+            margin: 12px 0;
+        }
+
+        .titulo-eventos p {
+            color: #705344;
+        }
+
+        .container-eventos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .evento {
+            background: #fffaf0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+            transition: transform 0.3s ease;
+            text-align: left;
+        }
+
+        .evento:hover {
+            transform: translateY(-8px);
+        }
+
+        .evento img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .evento-info {
+            padding: 25px;
+        }
+
+        .evento-info h3 {
+            color: #6b3525;
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+        }
+
+        .evento-info p {
+            color: #705344;
+            line-height: 1.6;
+        }
+
+        .evento-info .data {
+            display: inline-block;
+            margin-top: 15px;
+            color: #a47732;
+            font-weight: bold;
+        }
+
+        .mensagem-eventos {
+            margin-top: 40px;
+            color: #705344;
+            font-style: italic;
+        }
+
+        @media (max-width: 600px) {
+            #eventos {
+                padding: 65px 5%;
+            }
+
+            .titulo-eventos h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="logo">
+            <h1>Butterbeer Café</h1>
+        </div>
+
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre nós</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#eventos">Eventos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Início -->
+        <section id="inicio" class="inicio">
+
+            <div class="conteudo-inicio">
+
+                <span class="subtitulo">
+                    UMA EXPERIÊNCIA ENCANTADA
+                </span>
+
+                <h2>Nosso Universo Mágico</h2>
+
+                <p>
+                    Onde a magia encontra o sabor,
+                    e cada gole conta uma história.
+                </p>
+
+                <a href="#cardapio" class="botao">
+                    Conheça nosso cardápio
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Sobre nós -->
+        <section id="sobre" class="sobre">
+
+            <div class="sobre-imagem">
+                <img
+                    src="images/sobre-cafeteria.png"
+                    alt="Interior aconchegante do Butterbeer Café">
+            </div>
+
+            <div class="sobre-conteudo">
+
+                <span class="subtitulo">NOSSA HISTÓRIA</span>
+
+                <h2>Um lugar onde a magia acontece</h2>
+
+                <p>
+                    O Butterbeer Café nasceu da paixão por histórias
+                    encantadoras, sabores especiais e momentos inesquecíveis.
+                </p>
+
+                <p>
+                    Inspirados pelo universo da magia, criamos um espaço
+                    acolhedor para todos que desejam viver uma experiência
+                    diferente a cada visita.
+                </p>
+
+                <blockquote>
+                    "A magia está nos pequenos momentos."
+                </blockquote>
+
+                <a href="#cardapio" class="botao">
+                    Descubra nossos sabores
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Cardápio -->
+        <section id="cardapio" class="cardapio">
+
+            <div class="titulo-cardapio">
+
+                <span class="subtitulo">SABORES ENCANTADOS</span>
+
+                <h2>Nosso Cardápio</h2>
+
+                <p>
+                    Delícias preparadas para tornar seu momento mágico.
+                </p>
+
+            </div>
+
+            <div class="container-produtos">
+
+                <article class="produto">
+                    <img src="images/cerveja-amanteigada.jpg"
+                        alt="Cerveja amanteigada com espuma cremosa">
+
+                    <div class="produto-info">
+                        <h3>Cerveja Amanteigada</h3>
+                        <p>Uma bebida cremosa, doce e cheia de magia.</p>
+                        <span class="preco">R$ 18,00</span>
+                    </div>
+                </article>
+
+                <article class="produto">
+                    <img src="images/cafe-magico.jpg"
+                        alt="Café especial servido em uma xícara">
+
+                    <div class="produto-info">
+                        <h3>Café Encantado</h3>
+                        <p>Café especial com aroma irresistível.</p>
+                        <span class="preco">R$ 12,00</span>
+                    </div>
+                </article>
+
+                <article class="produto">
+                    <img src="images/cappuccino.jpg"
+                        alt="Cappuccino cremoso">
+
+                    <div class="produto-info">
+                        <h3>Cappuccino Mágico</h3>
+                        <p>Uma combinação perfeita de café e chocolate.</p>
+                        <span class="preco">R$ 16,00</span>
+                    </div>
+                </article>
+
+                <article class="produto">
+                    <img src="images/bolo-chocolate.jpg"
+                        alt="Fatia de bolo de chocolate">
+
+                    <div class="produto-info">
+                        <h3>Bolo da Floresta</h3>
+                        <p>Bolo de chocolate com cobertura especial.</p>
+                        <span class="preco">R$ 14,00</span>
+                    </div>
+                </article>
+
+                <article class="produto">
+                    <img src="images/cupcake.jpg"
+                        alt="Cupcake decorado">
+
+                    <div class="produto-info">
+                        <h3>Cupcake Encantado</h3>
+                        <p>Pequena delícia com cobertura cremosa.</p>
+                        <span class="preco">R$ 10,00</span>
+                    </div>
+                </article>
+
+                <article class="produto">
+                    <img src="images/torta.jpg"
+                        alt="Fatia de torta doce">
+
+                    <div class="produto-info">
+                        <h3>Torta dos Sonhos</h3>
+                        <p>Uma sobremesa delicada para adoçar seu dia.</p>
+                        <span class="preco">R$ 15,00</span>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Eventos -->
+        <section id="eventos">
+
+            <div class="titulo-eventos">
+
+                <span class="subtitulo">MOMENTOS ESPECIAIS</span>
+
+                <h2>Eventos Encantados</h2>
+
+                <p>
+                    Viva experiências mágicas e momentos inesquecíveis
+                    no Butterbeer Café!
+                </p>
+
+            </div>
+
+            <div class="container-eventos">
+
+                <article class="evento">
+
+                    <img src="images/noite-bruxos.jpg"
+                        alt="Ambiente decorado para uma noite mágica">
+
+                    <div class="evento-info">
+                        <h3>Noite dos Bruxos</h3>
+
+                        <p>
+                            Uma noite especial com bebidas encantadas,
+                            decoração temática e muita diversão.
+                        </p>
+
+                        <span class="data">Uma noite cheia de magia!</span>
+                    </div>
+
+                </article>
+
+                <article class="evento">
+
+                    <img src="images/festa-encantada.jpg"
+                        alt="Decoração de uma festa encantada">
+
+                    <div class="evento-info">
+                        <h3>Festas Encantadas</h3>
+
+                        <p>
+                            Comemore aniversários e datas especiais
+                            em um ambiente acolhedor e mágico.
+                        </p>
+
+                        <span class="data">Celebre com a gente!</span>
+                    </div>
+
+                </article>
+
+                <article class="evento">
+
+                    <img src="images/cha-tarde.jpg"
+                        alt="Mesa de chá da tarde com doces">
+
+                    <div class="evento-info">
+                        <h3>Chá da Tarde Mágico</h3>
+
+                        <p>
+                            Uma experiência deliciosa com chás,
+                            bolos e sobremesas especiais.
+                        </p>
+
+                        <span class="data">Uma pausa encantadora!</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p class="mensagem-eventos">
+                Para informações e reservas, entre em contato conosco!
+            </p>
+
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" class="contato">
+
+            <h2>Entre em Contato</h2>
+
+            <p>
+                Esperamos sua visita!
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+
+        <div class="rodape-container">
+
+            <div class="rodape-coluna">
+                <h2>Butterbeer Café</h2>
+
+                <p>
+                    Onde a magia encontra o sabor,
+                    e cada gole conta uma história.
+                </p>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Funcionamento</h3>
+
+                <p>Segunda a Sexta: 09h às 19h</p>
+                <p>Sábado e Domingo: 10h às 20h</p>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Contato</h3>
+
+                <p>Email: contato@butterbeercafe.com</p>
+                <p>Instagram: @butterbeercafe</p>
+            </div>
+
+        </div>
+
+        <div class="rodape-final">
+
+            <p>
+                &copy; 2026 Butterbeer Café. Todos os direitos reservados.
+            </p>
+
+            <p>Feito com magia e café!</p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
