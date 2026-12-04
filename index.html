@@ -11,105 +11,13 @@
 
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="stylesheet" href="css/style.css">
-
-    <style>
-        html {
-            scroll-behavior: smooth;
-            scroll-padding-top: 90px;
-        }
-
-        #eventos {
-            padding: 90px 8%;
-            background: #f8f0df;
-            text-align: center;
-        }
-
-        .titulo-eventos {
-            margin-bottom: 45px;
-        }
-
-        .titulo-eventos h2 {
-            font-size: 2.5rem;
-            color: #542b20;
-            margin: 12px 0;
-        }
-
-        .titulo-eventos p {
-            color: #705344;
-        }
-
-        .container-eventos {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-            max-width: 1100px;
-            margin: auto;
-        }
-
-        .evento {
-            background: #fffaf0;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
-            transition: transform 0.3s ease;
-            text-align: left;
-        }
-
-        .evento:hover {
-            transform: translateY(-8px);
-        }
-
-        .evento img {
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-            display: block;
-        }
-
-        .evento-info {
-            padding: 25px;
-        }
-
-        .evento-info h3 {
-            color: #6b3525;
-            font-size: 1.4rem;
-            margin-bottom: 12px;
-        }
-
-        .evento-info p {
-            color: #705344;
-            line-height: 1.6;
-        }
-
-        .evento-info .data {
-            display: inline-block;
-            margin-top: 15px;
-            color: #a47732;
-            font-weight: bold;
-        }
-
-        .mensagem-eventos {
-            margin-top: 40px;
-            color: #705344;
-            font-style: italic;
-        }
-
-        @media (max-width: 600px) {
-            #eventos {
-                padding: 65px 5%;
-            }
-
-            .titulo-eventos h2 {
-                font-size: 2rem;
-            }
-        }
-    </style>
 </head>
 
 <body>
 
-    <!-- Cabeçalho -->
+    <!-- CABEÇALHO -->
     <header>
+
         <div class="logo">
             <h1>Butterbeer Café</h1>
         </div>
@@ -123,12 +31,18 @@
                 <li><a href="#contato">Contato</a></li>
             </ul>
         </nav>
+
     </header>
 
     <main>
 
-        <!-- Início -->
+        <!-- INÍCIO COM VÍDEO DE FUNDO -->
         <section id="inicio" class="inicio">
+
+            <video class="video-fundo" autoplay muted loop playsinline aria-hidden="true">
+                <source src="videos/fundo-cafeteria.mp4" type="video/mp4">
+                Seu navegador não suporta vídeos.
+            </video>
 
             <div class="conteudo-inicio">
 
@@ -151,7 +65,7 @@
 
         </section>
 
-        <!-- Sobre nós -->
+        <!-- SOBRE NÓS -->
         <section id="sobre" class="sobre">
 
             <div class="sobre-imagem">
@@ -160,9 +74,11 @@
                     alt="Interior aconchegante do Butterbeer Café">
             </div>
 
-            <div class="sobre-conteudo">
+            <div class="conteudo-sobre">
 
-                <span class="subtitulo">NOSSA HISTÓRIA</span>
+                <span class="subtitulo">
+                    NOSSA HISTÓRIA
+                </span>
 
                 <h2>Um lugar onde a magia acontece</h2>
 
@@ -189,12 +105,14 @@
 
         </section>
 
-        <!-- Cardápio -->
+        <!-- CARDÁPIO -->
         <section id="cardapio" class="cardapio">
 
             <div class="titulo-cardapio">
 
-                <span class="subtitulo">SABORES ENCANTADOS</span>
+                <span class="subtitulo">
+                    SABORES ENCANTADOS
+                </span>
 
                 <h2>Nosso Cardápio</h2>
 
@@ -204,9 +122,11 @@
 
             </div>
 
-            <div class="container-produtos">
+            <!-- BEBIDAS E SOBREMESAS -->
+            <div class="cards">
 
-                <article class="produto">
+                <article class="card">
+
                     <img src="images/cerveja-amanteigada.jpg"
                         alt="Cerveja amanteigada com espuma cremosa">
 
@@ -215,9 +135,11 @@
                         <p>Uma bebida cremosa, doce e cheia de magia.</p>
                         <span class="preco">R$ 18,00</span>
                     </div>
+
                 </article>
 
-                <article class="produto">
+                <article class="card">
+
                     <img src="images/cafe-magico.jpg"
                         alt="Café especial servido em uma xícara">
 
@@ -226,9 +148,11 @@
                         <p>Café especial com aroma irresistível.</p>
                         <span class="preco">R$ 12,00</span>
                     </div>
+
                 </article>
 
-                <article class="produto">
+                <article class="card">
+
                     <img src="images/cappuccino.jpg"
                         alt="Cappuccino cremoso">
 
@@ -237,9 +161,11 @@
                         <p>Uma combinação perfeita de café e chocolate.</p>
                         <span class="preco">R$ 16,00</span>
                     </div>
+
                 </article>
 
-                <article class="produto">
+                <article class="card">
+
                     <img src="images/bolo-chocolate.jpg"
                         alt="Fatia de bolo de chocolate">
 
@@ -248,9 +174,11 @@
                         <p>Bolo de chocolate com cobertura especial.</p>
                         <span class="preco">R$ 14,00</span>
                     </div>
+
                 </article>
 
-                <article class="produto">
+                <article class="card">
+
                     <img src="images/cupcake.jpg"
                         alt="Cupcake decorado">
 
@@ -259,9 +187,11 @@
                         <p>Pequena delícia com cobertura cremosa.</p>
                         <span class="preco">R$ 10,00</span>
                     </div>
+
                 </article>
 
-                <article class="produto">
+                <article class="card">
+
                     <img src="images/torta.jpg"
                         alt="Fatia de torta doce">
 
@@ -270,103 +200,139 @@
                         <p>Uma sobremesa delicada para adoçar seu dia.</p>
                         <span class="preco">R$ 15,00</span>
                     </div>
+
                 </article>
 
             </div>
+
             <!-- LANCHINHOS ENCANTADOS -->
-<div class="categoria-cardapio">
-    <h2>Lanchinhos Encantados</h2>
+            <div class="categoria-cardapio">
 
-    <div class="container-produtos">
-        <div class="produto">
-            <img src="images/sanduiche.jpg" alt="Sanduíche">
-            <div class="produto-info">
-                <h3>Sanduíche Mágico</h3>
-                <p>Pão fresquinho com queijo, presunto e ingredientes especiais.</p>
-                <span class="preco">R$ 18,00</span>
+                <h2>Lanchinhos Encantados</h2>
+
+                <div class="cards">
+
+                    <article class="card">
+
+                        <img src="images/sanduiche.jpg" alt="Sanduíche">
+
+                        <div class="produto-info">
+                            <h3>Sanduíche Mágico</h3>
+                            <p>Pão fresquinho com queijo, presunto e ingredientes especiais.</p>
+                            <span class="preco">R$ 18,00</span>
+                        </div>
+
+                    </article>
+
+                    <article class="card">
+
+                        <img src="images/pao-queijo.jpg" alt="Pão de queijo">
+
+                        <div class="produto-info">
+                            <h3>Pão de Queijo Encantado</h3>
+                            <p>Pãezinhos quentinhos e deliciosos.</p>
+                            <span class="preco">R$ 10,00</span>
+                        </div>
+
+                    </article>
+
+                    <article class="card">
+
+                        <img src="images/croissant.jpg" alt="Croissant">
+
+                        <div class="produto-info">
+                            <h3>Croissant Dourado</h3>
+                            <p>Croissant amanteigado, crocante e macio.</p>
+                            <span class="preco">R$ 14,00</span>
+                        </div>
+
+                    </article>
+
+                    <article class="card">
+
+                        <img src="images/salgado.jpg" alt="Salgado">
+
+                        <div class="produto-info">
+                            <h3>Salgado do Feitiço</h3>
+                            <p>Salgado assado com recheio especial.</p>
+                            <span class="preco">R$ 12,00</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
             </div>
-        </div>
 
-        <div class="produto">
-            <img src="images/pao-queijo.jpg" alt="Pão de queijo">
-            <div class="produto-info">
-                <h3>Pão de Queijo Encantado</h3>
-                <p>Pãezinhos quentinhos e deliciosos.</p>
-                <span class="preco">R$ 10,00</span>
+            <!-- OUTRAS BEBIDAS MÁGICAS -->
+            <div class="categoria-cardapio">
+
+                <h2>Outras Bebidas Mágicas</h2>
+
+                <div class="cards">
+
+                    <article class="card">
+
+                        <img src="images/chocolate-quente.jpg" alt="Chocolate quente">
+
+                        <div class="produto-info">
+                            <h3>Chocolate Quente</h3>
+                            <p>Chocolate cremoso para aquecer seu coração.</p>
+                            <span class="preco">R$ 15,00</span>
+                        </div>
+
+                    </article>
+
+                    <article class="card">
+
+                        <img src="images/milkshake.jpg" alt="Milk-shake">
+
+                        <div class="produto-info">
+                            <h3>Milk-shake Encantado</h3>
+                            <p>Milk-shake cremoso de chocolate ou morango.</p>
+                            <span class="preco">R$ 18,00</span>
+                        </div>
+
+                    </article>
+
+                    <article class="card">
+
+                        <img src="images/suco.jpg" alt="Suco natural">
+
+                        <div class="produto-info">
+                            <h3>Suco Natural</h3>
+                            <p>Suco refrescante feito com frutas naturais.</p>
+                            <span class="preco">R$ 12,00</span>
+                        </div>
+
+                    </article>
+
+                    <article class="card">
+
+                        <img src="images/cha-gelado.jpg" alt="Chá gelado">
+
+                        <div class="produto-info">
+                            <h3>Chá Gelado</h3>
+                            <p>Uma bebida leve e refrescante.</p>
+                            <span class="preco">R$ 10,00</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
             </div>
-        </div>
-
-        <div class="produto">
-            <img src="images/croissant.jpg" alt="Croissant">
-            <div class="produto-info">
-                <h3>Croissant Dourado</h3>
-                <p>Croissant amanteigado, crocante e macio.</p>
-                <span class="preco">R$ 14,00</span>
-            </div>
-        </div>
-
-        <div class="produto">
-            <img src="images/salgado.jpg" alt="Salgado">
-            <div class="produto-info">
-                <h3>Salgado do Feitiço</h3>
-                <p>Salgado assado com recheio especial.</p>
-                <span class="preco">R$ 12,00</span>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!-- OUTRAS BEBIDAS MÁGICAS -->
-<div class="categoria-cardapio">
-    <h2>Outras Bebidas Mágicas</h2>
-
-    <div class="container-produtos">
-        <div class="produto">
-            <img src="images/chocolate-quente.jpg" alt="Chocolate quente">
-            <div class="produto-info">
-                <h3>Chocolate Quente</h3>
-                <p>Chocolate cremoso para aquecer seu coração.</p>
-                <span class="preco">R$ 15,00</span>
-            </div>
-        </div>
-
-        <div class="produto">
-            <img src="images/milkshake.jpg" alt="Milk-shake">
-            <div class="produto-info">
-                <h3>Milk-shake Encantado</h3>
-                <p>Milk-shake cremoso de chocolate ou morango.</p>
-                <span class="preco">R$ 18,00</span>
-            </div>
-        </div>
-
-        <div class="produto">
-            <img src="images/suco.jpg" alt="Suco natural">
-            <div class="produto-info">
-                <h3>Suco Natural</h3>
-                <p>Suco refrescante feito com frutas naturais.</p>
-                <span class="preco">R$ 12,00</span>
-            </div>
-        </div>
-
-        <div class="produto">
-            <img src="images/cha-gelado.jpg" alt="Chá gelado">
-            <div class="produto-info">
-                <h3>Chá Gelado</h3>
-                <p>Uma bebida leve e refrescante.</p>
-                <span class="preco">R$ 10,00</span>
-            </div>
-        </div>
-    </div>
-</div>
 
         </section>
 
-        <!-- Eventos -->
-        <section id="eventos">
+        <!-- EVENTOS -->
+        <section id="eventos" class="eventos">
 
             <div class="titulo-eventos">
 
-                <span class="subtitulo">MOMENTOS ESPECIAIS</span>
+                <span class="subtitulo">
+                    MOMENTOS ESPECIAIS
+                </span>
 
                 <h2>Eventos Encantados</h2>
 
@@ -377,9 +343,9 @@
 
             </div>
 
-            <div class="container-eventos">
+            <div class="cards">
 
-                <article class="evento">
+                <article class="card">
 
                     <img src="images/noite-bruxos.jpg"
                         alt="Ambiente decorado para uma noite mágica">
@@ -397,7 +363,7 @@
 
                 </article>
 
-                <article class="evento">
+                <article class="card">
 
                     <img src="images/festa-encantada.jpg"
                         alt="Decoração de uma festa encantada">
@@ -415,7 +381,7 @@
 
                 </article>
 
-                <article class="evento">
+                <article class="card">
 
                     <img src="images/cha-tarde.jpg"
                         alt="Mesa de chá da tarde com doces">
@@ -441,7 +407,7 @@
 
         </section>
 
-        <!-- Contato -->
+        <!-- CONTATO -->
         <section id="contato" class="contato">
 
             <h2>Entre em Contato</h2>
@@ -454,7 +420,7 @@
 
     </main>
 
-    <!-- Rodapé -->
+    <!-- RODAPÉ -->
     <footer class="rodape">
 
         <div class="rodape-container">
